@@ -1,4 +1,4 @@
-# Bienvenidos a la wiki de la librería EduROV!
+# ¡Bienvenidos a la wiki de la librería EduROV!
 Vamos a ver los ejemplos la configuración de los puentes H para los ejemplos de la librería.
 Hay que tener en cuenta los tipos de puente que podemos usar, definiéndose los siguientes:
 
