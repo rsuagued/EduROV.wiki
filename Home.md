@@ -6,5 +6,15 @@ Hay que tener en cuenta los tipos de puente que podemos usar, definiéndose los 
 Realmente es un montaje de un puente convencional con dos entradas y un enable para cada motor, en el cual se le invierte la entrada 2 con respecto a la entrada 1. En consecuencia, controlamos el motor con un pin de control para ambos terminales del motor y un enable.
 
 ![Puente EduShield](https://onedrive.live.com/download.aspx?authkey=%21ABSD4CXBeAIu5-I&cid=013EF063343DB390&resid=13EF063343DB390%211048&parId=13EF063343DB390%211046&o=OneUp)
-PUENTE_LM298N
+
+### PUENTE_LM298N
+Es unos de los puentes más usados y en la librería se denomina así, siempre que se queden los enables activados por hardware (los jumpers que está al lado de los pines de control). Por lo que, se utilizará con los pines de control directamente pin1 y pin2 para cada motor.
+
+![Puente LM298N](https://onedrive.live.com/download.aspx?authkey=%21ALDFxX8mRUkTx-w&cid=013EF063343DB390&resid=13EF063343DB390%211050&parId=13EF063343DB390%211046&o=OneUp)
+
+### PUENTE_LM298N_HEX
+Es el mismo que el anterior pero con los enables conectados directamente al Arduino. Por lo que, se utilizará con los pines de control directamente pin1 y pin2 para cada motor y aparte el pin Enable que habilita su funcionamiento.
+
+![LM298N_HEX](https://onedrive.live.com/download.aspx?authkey=%21AHgFUTXFK7r5XTQ&cid=013EF063343DB390&resid=13EF063343DB390%211049&parId=13EF063343DB390%211046&o=OneUp)
+
 ### [Ejemplo Chasis2MotoresYPuenteLM298N](https://github.com/rsuagued/EduROV/wiki/Robot-con-LM298N-y-dos-motores-DC)
