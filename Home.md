@@ -13,7 +13,7 @@ Es unos de los puentes más usados y en la librería se denomina así, siempre q
 ![Puente LM298N](https://onedrive.live.com/download.aspx?authkey=%21ALDFxX8mRUkTx-w&cid=013EF063343DB390&resid=13EF063343DB390%211050&parId=13EF063343DB390%211046&o=OneUp)
 
 ### PUENTE_LM298N_HEX
-Es el mismo que el anterior pero con los enables conectados directamente al Arduino. Por lo que, se utilizará con los pines de control directamente pin1 y pin2 para cada motor y aparte el pin Enable que habilita su funcionamiento.
+Es el mismo que el anterior pero con los enables conectados directamente al Arduino. Por lo que, se utilizará el pin Enable, que habilita el funcionamiento de los dos motores, el pin1 y el pin2 para cada motor.
 
 ![LM298N_HEX](https://onedrive.live.com/download.aspx?authkey=%21AHgFUTXFK7r5XTQ&cid=013EF063343DB390&resid=13EF063343DB390%211049&parId=13EF063343DB390%211046&o=OneUp)
 
